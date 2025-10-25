@@ -1,0 +1,100 @@
+body{
+  width: 100vw;  
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: antiquewhite;
+      font-family: "Red Hat Display", sans-serif;
+
+
+
+}
+
+.card{
+  width: 450px;
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.picture img{
+border-radius: 10px 10px 0 0;
+}
+
+
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  text-align: center;
+    padding: 40px;
+}
+
+
+
+.satauri{
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.fasi{
+  background-color: #F7F9EF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+ 
+}
+
+.noti{
+  display: flex;
+    align-items: center;
+ gap: 10px;
+}
+
+.gilakebi{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.gilakebi a{
+    text-decoration: none;
+}
+.gilakebi a:hover{
+  color: black;}
+
+p{
+  text-align: center;
+color: #717FA6;
+
+}
+
+button{
+    color: white;
+    background: hsl(245, 75%, 52%);
+    border: none;
+    border-radius: 10px;
+    height: 50px;
+    box-shadow: 0px 20px 21px rgb(56 42 255 / 19%);
+}
+
+
+button:hover{
+  background: hsl(244, 66%, 28%);
+  cursor: pointer;
+}
+
+.cange:hover{
+ text-decoration: none;
+}
